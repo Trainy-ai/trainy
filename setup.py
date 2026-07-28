@@ -38,7 +38,7 @@ def parse_readme(readme: str) -> str:
 
 install_requires = [
     "wheel",
-    "ray[default]==2.4.0",
+    "ray[default]==2.56.0",
     "torch>=2.0.0",
     "gpustat==1.0",
     "posthog",
